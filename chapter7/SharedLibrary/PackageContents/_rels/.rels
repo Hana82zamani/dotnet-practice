@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Type="http://schemas.microsoft.com/packaging/2010/07/manifest" Target="/Hana.SharedLibrary.nuspec" Id="R233C0C851307168B" />
+  <Relationship Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="/package/services/metadata/core-properties/cc009f8a622047b89c2baddddcd806e9.psmdcp" Id="RE2F210DB16683E4D" />
+</Relationships>

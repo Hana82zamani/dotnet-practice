@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AotConsole/AotConsole.csproj" />
+  <Project Path="DotNetEverywhere/DotNetEverywhere.csproj" />
+  <Project Path="ProductLibrary/ProductLibrary.csproj" />
+  <Project Path="SharedLibrary/SharedLibrary.csproj" />
+  <Project Path="StoreApp/StoreApp.csproj" />
+</Solution>

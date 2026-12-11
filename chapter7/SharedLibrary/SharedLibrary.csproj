@@ -1,0 +1,22 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
+    <PackageId>Hana.SharedLibrary</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Title>My Shared Library</Title>
+    <Authors>Hana</Authors>
+    <Description>Three useful string extension methods.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+  <None Include="readme.md"
+        PackagePath="\" 
+        Pack="true" />
+</ItemGroup>
+
+</Project>
